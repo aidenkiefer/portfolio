@@ -96,3 +96,7 @@ No staging changes, making commits or pushing. Leave that to the user.
 When in doubt:
 → Do less, not more.
 → Ask before expanding scope.
+
+## Frontend work
+
+- **Frontend work:** For UI design, implementation, copy, accessibility or UX review, automatically include `frontend-review` in the ticket and read `docs/workflow/frontend-review/SKILL.md` before work, even if omitted. Count it as one domain skill. Replace optional design packs as needed to stay within budget.

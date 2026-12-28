@@ -26,3 +26,5 @@
 - **Codebase map:** `docs/index.md`
 - **Chatbot ops + architecture (human):** `docs/chatbot-feature.md`, `app/api/chat/route.ts`
 - **External skills library (optional):** `~/projects/skills/` when using workflow-core skill names from the task-type map
+
+- **Frontend work:** For UI design, implementation, copy, accessibility or UX review, automatically include `frontend-review` in the ticket and read `docs/workflow/frontend-review/SKILL.md` before work, even if omitted. Count it as one domain skill. Replace optional design packs as needed to stay within budget.
